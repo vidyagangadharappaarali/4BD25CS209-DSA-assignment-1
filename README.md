@@ -14,10 +14,5 @@ Contents
 
 - "Array_Programs_Assignment.pdf" – Contains the array programming assignment questions.
 
-Programming Language
-
-Java (update this if your assignment uses another language).
-
-Author
-
-Vidyag
+Programming Language C
+Vidya Gangadharappa Arali
